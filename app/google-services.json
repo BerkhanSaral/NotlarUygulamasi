@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "469594026056",
+    "firebase_url": "https://sozlukuygulamasifirebase-8fa0e-default-rtdb.firebaseio.com",
+    "project_id": "sozlukuygulamasifirebase-8fa0e",
+    "storage_bucket": "sozlukuygulamasifirebase-8fa0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469594026056:android:0801f8ef84f94fd01b687d",
+        "android_client_info": {
+          "package_name": "com.info.notlaruygulamasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk5rtiKNd_6HsRcYtRbNdyFueLV58Roi4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469594026056:android:483c0b5694df19841b687d",
+        "android_client_info": {
+          "package_name": "com.info.sozukuygulamasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAk5rtiKNd_6HsRcYtRbNdyFueLV58Roi4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
